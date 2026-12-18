@@ -6,7 +6,7 @@ An 8-bit arithmetic and logic datapath implemented in VHDL and Quartus Block Dia
   <img src="media/de2-board.jpeg" width="420" alt="Altera DE2 board with the seven-segment outputs illuminated">
 </p>
 
-[Watch the silent DE2 hardware demo](media/de2-demo.mp4) · [View the Quartus schematic photo](media/quartus-block-diagram.jpeg)
+[Watch the DE2 hardware demo](media/de2-demo.mp4) · [View the Quartus schematic photo](media/quartus-block-diagram.jpeg)
 
 ## Architecture
 
