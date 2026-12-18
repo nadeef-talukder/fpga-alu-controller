@@ -1,0 +1,13 @@
+# Quartus build databases and output
+db/
+incremental_db/
+output_files/
+simulation/
+*.qws
+*.bak
+*.sof
+*.pof
+
+# Local files
+.DS_Store
+Thumbs.db
